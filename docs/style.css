@@ -25,3 +25,56 @@ body{background:radial-gradient(ellipse at 72% 40%,#eee7fb55,transparent 56%),#f
 @media(max-width:350px){.journey-open{padding:0}.rm-name b{font-size:10px}.rm-direct a,.rm-direct button{min-width:33px}.inline-activity{gap:6px}.inline-activity dt{font-size:9px}.best-mock>span,.course-overview>span{font-size:10px}.course-overview{padding-left:13px}.best-mock{padding-right:13px}.open-progress-label,.open-progress-label b{font-size:10px}}
 #home-frame:has(.journey-open.has-exam) .search,#home-frame:has(.journey-open.has-warning) .search,#home-frame:has(.feedback-preview) .search{display:none}
 @media(max-width:700px) and (max-height:730px){#home-frame:has(.journey-open.has-exam) main,#home-frame:has(.journey-open.has-warning) main{overflow-y:auto;overscroll-behavior:contain}.journey-open.has-exam .open-learning,.journey-open.has-warning .open-learning{margin-top:12px}.journey-open.has-exam .open-title{margin-bottom:8px}}
+
+/* Keep all information reachable when the viewport, text size or content changes. */
+main{overflow-y:auto;overscroll-behavior-y:contain;scroll-padding-block:12px;padding-bottom:14px;scrollbar-width:thin}
+main>#journey{flex:0 0 auto;min-width:0;max-width:100%}
+.journey-open,.open-title>div,.open-guidance,.open-learning,.course-overview,
+.best-mock,.inline-activity>div,.contact-title>div,.sheet-header h2{min-width:0}
+.journey-open,.sheet{overflow-wrap:anywhere}
+.steps-link,.more-info,.rm-direct{flex-shrink:0}
+.learning-overview{grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr)}
+.inline-activity{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) minmax(0,1.2fr)}
+.inline-activity dt{white-space:normal;line-height:1.4}
+.open-progress-label b{text-align:right}
+.field span{flex:0 1 40%;min-width:0}
+.field strong{flex:1;min-width:0}
+.contact-buttons{flex-wrap:wrap}
+.sheet #sheet-body{padding-bottom:4px}
+.sheet-header,.sheet #sheet-footer{overflow-wrap:anywhere}
+.learning-section-head button,.course-overview button,.feedback-preview button{min-height:44px}
+.rm-direct a,.rm-direct button{min-width:44px;min-height:44px}
+.preview-box details[open]{max-height:calc(100dvh - 12px);overflow-y:auto;overscroll-behavior:contain}
+@media(min-width:701px) and (max-width:800px){
+  body{gap:24px;padding:16px 12px}
+  .studio{width:240px}
+  .device-wrap{width:350px}
+}
+@media(max-width:700px){
+  body{height:100vh;height:100dvh;padding-top:env(safe-area-inset-top)}
+  .device{min-height:0}
+  #home-frame{--home-gutter:16px;padding-left:max(var(--home-gutter),env(safe-area-inset-left));padding-right:max(var(--home-gutter),env(safe-area-inset-right))}
+  .bottom-nav{height:calc(62px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);margin-left:calc(-1 * var(--home-gutter));margin-right:calc(-1 * var(--home-gutter))}
+  .home-indicator{display:none}
+}
+/* A phone in landscape should keep the same app shell, with a scrollable body. */
+@media(min-width:701px) and (max-width:1000px) and (max-height:500px){
+  body{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;height:100vh;height:100dvh;min-height:0;overflow:hidden;padding:env(safe-area-inset-top) 0 0;background:#fff}
+  .studio{width:100%;height:44px;flex-shrink:0;position:relative;z-index:20}
+  .brand,.studio-copy,.studio-legend,.sample-note,.device-caption,.preview-nav{display:none}
+  .preview-box{display:flex;align-items:center;gap:8px;height:44px;margin:0;padding:4px 12px;border-radius:0}
+  .preview-box>label{margin:0;white-space:nowrap;font-size:11px}
+  .preview-box>select{width:0;min-width:0;flex:1;font-size:12px;padding:8px}
+  .preview-box details{margin:0;padding:0;border:0;flex-shrink:0}
+  .preview-box summary{font-size:11px}
+  .preview-box details[open]{position:absolute;top:2px;right:8px;width:270px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;box-shadow:0 8px 24px #11182720}
+  .device-wrap{width:100%;flex:1;min-height:0}
+  .device{width:100%;height:100%;min-height:0;border:0;border-radius:0;box-shadow:none}
+  .status-bar,.home-indicator,.search{display:none}
+  #home-frame{height:100%;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left))}
+  .app-header{min-height:54px}
+  .bottom-nav{height:calc(58px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom)}
+  .sheet{max-height:calc(100% - 6px);padding-bottom:max(12px,env(safe-area-inset-bottom))}
+}
+
+@media(max-width:350px){#home-frame{--home-gutter:12px}}

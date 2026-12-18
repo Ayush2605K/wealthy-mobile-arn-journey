@@ -21,8 +21,11 @@ Open http://localhost:8847.
 ## Validate
 
 ```sh
-node tests/render.mjs
+npm ci
+npm test
 ```
+
+See [QA.md](QA.md) for the scenario checklist, fixes, and outstanding browser/device verification. The test suite uses a DOM harness; it does not render screen geometry.
 
 ## GitHub Pages
 
@@ -37,5 +40,7 @@ Published from `main`, `/docs`. No build step is required.
 - CPE/eCPE routes await confirmed requirements and are not added.
 - Previous exam-history tables, unsupported questions-attempted metrics, and invented identifiers or dates are excluded.
 - Scenario dates use a fixed preview clock for consistency.
+- Recovery controls demonstrate sample-data transitions; they do not call live APIs.
+- Home allows scrolling when content cannot fit, rather than cutting off information.
 
 Source: mobile prototype revision 4, exported from commit `b033a660a3cec47bc4bee69a1c7ebe3dae399ee8`.
