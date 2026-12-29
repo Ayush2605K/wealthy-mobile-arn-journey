@@ -2,11 +2,11 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {parseHTML} from 'linkedom';
-import {scenarios} from '../docs/fixtures.mjs';
-import {project} from '../docs/model.mjs';
-import {card} from '../docs/view.mjs';
+import {scenarios} from '../docs/previous/fixtures.mjs';
+import {project} from '../docs/previous/model.mjs';
+import {card} from '../docs/previous/view.mjs';
 
-const {window,document}=parseHTML(readFileSync(new URL('../docs/index.html',import.meta.url),'utf8'));
+const {window,document}=parseHTML(readFileSync(new URL('../docs/previous/index.html',import.meta.url),'utf8'));
 // Linkedom does not implement native select selection or browser navigation.
 Object.defineProperty(window.HTMLSelectElement.prototype,'value',{
   get(){return this.querySelector('option[selected]')?.value||this.querySelector('option')?.value||'';},
@@ -15,7 +15,7 @@ Object.defineProperty(window.HTMLSelectElement.prototype,'value',{
 Object.assign(globalThis,{window,document,location:{search:'?state=overview-error'}});
 const opened=[];
 window.open=(...args)=>opened.push(args);
-await import('../docs/app.mjs');
+await import('../docs/previous/app.mjs');
 const $=id=>document.getElementById(id);
 const click=element=>{
   assert.ok(element,'A requested action must be present');

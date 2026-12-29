@@ -1,40 +1,33 @@
-# Mobile ARN prototype audit
+# Mobile ARN design verification
 
-18 December 2026 · GitHub Pages sample-data prototype
+Design-team flow revision · GitHub Pages sample-data prototype
 
 ## Verified
 
-- All 37 preview scenarios render with the expected status, primary action and supplied current-stage fields.
-- 2,970 combinations of NISM connection, Academy access and RM availability passed DOM interaction checks (30,285 action invocations).
-- Checked course progress, best/latest mock percentages, mock count/date, practice count/accuracy against the fixture projection, including valid zero and missing values.
-- Bottom sheets open/close, keep Home content unchanged, make the background inert and retain full rejection feedback. Escape and backdrop dismissal work in the DOM harness.
-- External button handlers use the expected NISM, Academy, Partner App and Create Proposal URLs. Phone/email anchors use valid URI schemes.
-- Academy, Partner App and Create Proposal returned HTTP 200. The published Partner App bundle explicitly registers the Create Proposal route. HTTP checks do not verify authenticated workflows.
-- CSS syntax and JavaScript syntax checks passed.
+- All 37 scenarios render the expected status, primary action and current-stage fields using the existing API projection.
+- 2,970 combinations of connection, Academy access and RM availability pass DOM interaction checks.
+- Best/latest mock percentages, mock count/date, course progress and practice metrics match their fixtures, including valid zero and missing values.
+- Opening sheet → View Details → journey, Close → Home, persistent Home strip, back navigation, timeline, details expanders and contact sheets are implemented.
+- One combined course/mock card has one Academy CTA. No exam-history table, questions-attempted metric, learning time, module counts or invented IDs are displayed.
+- All 37 states were measured in Chrome across seven device presets (259 cases). No tested card, action or badge extended horizontally beyond the phone frame. Longer content remains vertically scrollable.
+- Opening sheets were checked across 37 states at 320×568, 375×667 and 390×844 (111 cases). The CTA remains in the fixed sheet footer; overflow can scroll within the sheet body.
+- Actual mobile CSS viewports at 320×568 and 390×844 were visually reviewed. The short-screen sheet reduces illustration space. At 390×844 the initial journey state shows progress, action, merged learning and RM contact in the same frame; longer states can require scrolling.
+- RM phone/email/WhatsApp destinations were inspected. External action handlers resolve to the expected NISM, Academy, Partner App and Create Proposal URLs.
+- Mobile preview controls close when selecting a scenario or replaying the welcome sheet, so the new sheet cannot be hidden behind the controls.
 
-## Fixes published
+Browser measurement records and screenshots are in `verification/`.
 
-- Home content can scroll when it exceeds the available space, including long feedback, connection warnings and larger text. It is no longer confined to a non-scrollable area.
-- Long labels, names and field values can wrap; narrow grids can shrink without forcing content outside the viewport.
-- Added safe-area padding, more reliable bottom-sheet sizing, landscape handling, intermediate-width layout protection and larger touch targets.
-- Missing booking dates show “Date unavailable” alongside the known attempt number.
-- Journey retry restores the last loaded preview stage. A first-load error with no prior data stays unavailable instead of inventing a stage.
-- Academy retry demonstrates recovery instead of reopening the identical error sheet. Sign-in errors offer Open Partner App; absent enrolment offers support rather than an Academy launch.
-- Preview options close after changing states; missing rejection feedback no longer tells users to read feedback that is absent.
+## Scope and limitations
 
-## Still needs browser/device verification
-
-**No visual mobile browser was available for this audit.** DOM tests do not measure rendered geometry, clipping, touch hit boxes or native focus. The CSS fixes address source-level overflow risks, but pixel-level fitting is not yet certified.
-
-- Review portrait widths 320, 360, 375, 390 and 430 px, short screens, landscape, increased text size and devices with safe areas. Check the lower learning metrics and RM row, plus long feedback/contact sheets.
-- NISM returned HTTP 403 to automated requests. Verify the portal manually; the prototype uses the supplied official URL.
-- Verify signed-in Academy and Create Proposal flows, plus actual phone/email app launches, on a device.
-- Other Partner App navigation remains intentionally contextual in this prototype and shows a notice. It is not a complete application.
-- Recovery uses sample data. Production must call the relevant API and use a fresh education-link ticket. No backend changes were made.
+- This is browser-based device-size testing, not a native iOS/Android or hardware certification. Platform font scaling, real safe areas and external application handoff still need device QA.
+- External destination URLs and handlers were checked; authenticated Academy/NISM/proposal workflows were not completed. No calls, messages, bookings or proposals were submitted.
+- Other Home sections preserve the reference's presentation and use sample data/contextual notices. They are not a complete implementation of the Partner App.
+- The source coin artwork uses CSS float motion rather than the original Lottie timeline. No claim of pixel-identical animation is made.
+- Recovery controls simulate data transitions; production must use live API responses and fresh education-link tickets.
 
 ## Scenario coverage
 
-Each link opens the corresponding sample state. “Verified” here means content/DOM checks, not a visual mobile pass.
+Use the state picker for the full flow, or append `#arn-journey` to a scenario link to open its detailed view directly.
 
 | Preview state | Status shown | Main action |
 | --- | --- | --- |
@@ -74,4 +67,4 @@ Each link opens the corresponding sample state. “Verified” here means conten
 | [Journey · Loading](https://ayush2605k.github.io/wealthy-mobile-arn-journey/?state=loading) | Loading | — |
 | [Journey · Empty response](https://ayush2605k.github.io/wealthy-mobile-arn-journey/?state=empty-response) | Information unavailable | Try again |
 | [Journey · API error](https://ayush2605k.github.io/wealthy-mobile-arn-journey/?state=overview-error) | Information unavailable | Try again |
-| [Journey · Not in programme](https://ayush2605k.github.io/wealthy-mobile-arn-journey/?state=not-enrolled) | Journey hidden | Explore the store (app context only) |
+| [Journey · Not in programme](https://ayush2605k.github.io/wealthy-mobile-arn-journey/?state=not-enrolled) | Journey hidden | Back to Home (direct journey URL only) |

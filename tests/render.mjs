@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
-import {project} from '../docs/model.mjs';
-import {scenarios} from '../docs/fixtures.mjs';
-import {card,guidance} from '../docs/view.mjs';
+import {project} from '../docs/previous/model.mjs';
+import {scenarios} from '../docs/previous/fixtures.mjs';
+import {card,guidance} from '../docs/previous/view.mjs';
 for(const [id,s] of Object.entries(scenarios)){
  const d=project(s.overview,{http:s.http||200});
  const html=card(d,{loading:s.loading});assert.ok(html.length>80,id);

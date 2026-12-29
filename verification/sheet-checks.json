@@ -1,0 +1,1001 @@
+[
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "programme-started"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "profile-pending"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "profile-disapproved"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "profile-disapproved-no-feedback"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "profile-unknown"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "profile-approved"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "profile-approved-stage-lag"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "exam-booked"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "exam-rescheduled"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "exam-rebooked"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "exam-booked-no-details"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "exam-date-passed"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "result-unknown-recent"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "result-unknown-old"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "exam-not-cleared"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "exam-missed"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "booking-refunded"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "refund-then-booked"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "exam-cleared"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "arn-applied"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "arn-attached"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "credentials"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "temporary-nism-error"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "zero-mock"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "no-learning-activity"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "course-complete"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "practice-accuracy-missing"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "learning-setup"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "learning-denied"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "learning-error"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "unknown-status"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "status-conflict"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "no-team"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "loading"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "empty-response"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "overview-error"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": true,
+    "horizontal": false,
+    "model": "iphone14",
+    "state": "not-enrolled"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "programme-started"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "profile-pending"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "profile-disapproved"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "profile-disapproved-no-feedback"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "profile-unknown"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "profile-approved"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "profile-approved-stage-lag"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "exam-booked"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "exam-rescheduled"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "exam-rebooked"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "exam-booked-no-details"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "exam-date-passed"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "result-unknown-recent"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "result-unknown-old"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "exam-not-cleared"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "exam-missed"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "booking-refunded"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "refund-then-booked"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "exam-cleared"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "arn-applied"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "arn-attached"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "credentials"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "temporary-nism-error"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "zero-mock"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "no-learning-activity"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "course-complete"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "practice-accuracy-missing"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "learning-setup"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "learning-denied"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "learning-error"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "unknown-status"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "status-conflict"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "no-team"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "loading"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "empty-response"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "overview-error"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": true,
+    "horizontal": false,
+    "model": "iphone-se",
+    "state": "not-enrolled"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "programme-started"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "profile-pending"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "profile-disapproved"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "profile-disapproved-no-feedback"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "profile-unknown"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "profile-approved"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "profile-approved-stage-lag"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "exam-booked"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "exam-rescheduled"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "exam-rebooked"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "exam-booked-no-details"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "exam-date-passed"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "result-unknown-recent"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "result-unknown-old"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "exam-not-cleared"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "exam-missed"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "booking-refunded"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "refund-then-booked"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "exam-cleared"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "arn-applied"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "arn-attached"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "credentials"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "temporary-nism-error"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "zero-mock"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "no-learning-activity"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "course-complete"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "practice-accuracy-missing"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "learning-setup"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "learning-denied"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "learning-error"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "unknown-status"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "status-conflict"
+  },
+  {
+    "bodyOverflow": true,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "no-team"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "loading"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "empty-response"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": false,
+    "horizontal": false,
+    "model": "small",
+    "state": "overview-error"
+  },
+  {
+    "bodyOverflow": false,
+    "bodyScroll": "auto",
+    "footerCut": false,
+    "hidden": true,
+    "horizontal": false,
+    "model": "small",
+    "state": "not-enrolled"
+  }
+]
