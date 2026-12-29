@@ -1,6 +1,6 @@
 import {project,milestones} from './model.mjs';
 import {scenarios,teamFixture} from './fixtures.mjs';
-import {esc,pct,icon,button,initials,homeView,journeyView,welcomeSheet} from './ui.mjs?v=design-4';
+import {esc,pct,icon,button,initials,homeView,journeyView,welcomeSheet} from './ui.mjs?v=design-5';
 
 const $=id=>document.getElementById(id);
 const ids=Object.keys(scenarios);
