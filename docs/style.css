@@ -40,3 +40,5 @@
  .welcome-sheet #sheet-footer{padding-top:14px}
 }
 @media(max-width:700px){body:has(#overlay:not([hidden])) .mobile-preview-controls{display:none}}
+
+@media(min-width:701px){.preview-panel{max-height:calc(100dvh - 60px);overflow-y:auto;scrollbar-width:none}.preview-panel::-webkit-scrollbar{display:none}}

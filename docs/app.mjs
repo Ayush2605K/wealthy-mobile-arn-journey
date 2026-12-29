@@ -63,7 +63,7 @@ function closePreviewControls(){
 }
 function fitDevice(){
  const [name,width,height]=devices[$('device-model').value]||devices.iphone14;
- const scale=window.innerWidth<=700?1:Math.max(.45,Math.min(1,(window.innerHeight-72)/(height+12)));
+ const scale=window.innerWidth<=700?1:Math.max(.45,Math.min(1,(window.innerHeight-100)/(height+12)));
  document.documentElement.style.setProperty('--phone-width',`${width}px`);
  document.documentElement.style.setProperty('--phone-height',`${height}px`);
  document.documentElement.style.setProperty('--preview-scale',scale);
