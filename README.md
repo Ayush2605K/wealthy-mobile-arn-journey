@@ -11,7 +11,7 @@ Interactive Partner App design prototype using the design team's Home → welcom
 - Home opens with an ARN quick-view bottom sheet. View Details opens the journey page; closing the sheet reveals Home.
 - The top ARN banner is removed. The persistent ARN strip sits above the reference-style five-item bottom navigation. The existing Quick Actions shortcut is retained.
 - The dedicated page keeps progress, current state, next action, learning and RM support in that order. Current exam date/time/centre appear upfront when supplied.
-- One learning card combines best mock score, mocks taken and course progress, with one Wealth Academy CTA. Its expander contains latest mock score/date and practice sets/accuracy.
+- One learning card combines best mock score, mocks taken and course progress, with one Wealth Academy CTA. A separate lavender Learning Activity card opens a modal bottom sheet containing latest mock score/date and practice sets/accuracy.
 - Current-stage details expand in place. Timeline, RM contact and recovery information use bottom sheets. Previous exam attempts, unsupported metrics and invented identifiers/dates are excluded.
 - Choose among seven phone presets and 37 stage/substate scenarios. On a phone, use Preview settings. Smaller screens retain scrolling when necessary rather than clipping content.
 

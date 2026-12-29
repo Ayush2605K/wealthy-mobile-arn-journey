@@ -1,0 +1,1156 @@
+[
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "programme-started",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "profile-pending",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "profile-disapproved",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "profile-disapproved-no-feedback",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "profile-unknown",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "profile-approved",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "profile-approved-stage-lag",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "exam-booked",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "exam-rescheduled",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "exam-rebooked",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "exam-booked-no-details",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "exam-date-passed",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "result-unknown-recent",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "result-unknown-old",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "exam-not-cleared",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "exam-missed",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "booking-refunded",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "refund-then-booked",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "exam-cleared",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "arn-applied",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "arn-attached",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "credentials",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "temporary-nism-error",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "zero-mock",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "no-learning-activity",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "course-complete",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "practice-accuracy-missing",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "learning-setup",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "learning-denied",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "learning-error",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "unknown-status",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "status-conflict",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": [
+      "14px",
+      "20px",
+      "600",
+      "18px"
+    ],
+    "heading": [
+      "23px",
+      "31.625px",
+      "600",
+      "0px"
+    ],
+    "inline": false,
+    "rm": [
+      "16px",
+      "normal",
+      "400",
+      "26px"
+    ],
+    "state": "no-team",
+    "trigger": [
+      "14px",
+      "20px",
+      "500",
+      "22px"
+    ],
+    "sheet": {
+      "kind": "learning",
+      "modal": "true",
+      "radius": "22px",
+      "title": "Learning activity"
+    }
+  },
+  {
+    "cta": null,
+    "heading": null,
+    "inline": false,
+    "rm": null,
+    "state": "loading",
+    "trigger": null
+  },
+  {
+    "cta": null,
+    "heading": null,
+    "inline": false,
+    "rm": null,
+    "state": "empty-response",
+    "trigger": null
+  },
+  {
+    "cta": null,
+    "heading": null,
+    "inline": false,
+    "rm": null,
+    "state": "overview-error",
+    "trigger": null
+  },
+  {
+    "cta": null,
+    "heading": null,
+    "inline": false,
+    "rm": null,
+    "state": "not-enrolled",
+    "trigger": null
+  }
+]

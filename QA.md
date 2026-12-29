@@ -1,3 +1,7 @@
+## Reference styling follow-up
+
+Measured the original Lovable components and corrected shared typography, padding, radius and CTA treatments. Browser checks cover all 37 scenarios, including opening/closing the Learning Activity modal for every scenario with learning data. Additional width checks cover all 37 scenarios at 320 and 430 px. No card overflow found. Measurements are recorded in `verification/reference-parity.json`. The merged learning section remains the intentional layout change; unsupported metrics are excluded. Original coin animation remains pending the source Lottie file.
+
 # Mobile ARN design verification
 
 Design-team flow revision · GitHub Pages sample-data prototype

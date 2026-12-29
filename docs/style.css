@@ -62,3 +62,32 @@
 .learning-sheet-list>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid #e3e3e3}.learning-sheet-list>div:last-child{border:0}
 .learning-sheet-list dt{font-size:14px;line-height:22px;color:#7e7e7e}.learning-sheet-list dd{margin:0;font-size:16px;line-height:22px;font-weight:600;text-align:right}
 .sheet[data-kind=learning] h2{font-size:18px;line-height:28px}.sheet[data-kind=learning] p{font-size:14px;line-height:20px}
+
+/* Computed-style parity with the supplied Lovable reference. */
+.journey-header h1{font-size:18px;line-height:27px;letter-spacing:normal}
+.all-steps{font-size:12px;line-height:16px;font-weight:500;color:#6725f4}
+.journey-progress h2{font-size:20px;line-height:28px;letter-spacing:normal}
+.stage-card{padding:16px;border-radius:22px;box-shadow:0 2px 8px #1c1c1c0f}
+.stage-card>h2{font-size:23px;line-height:31.625px;letter-spacing:normal}
+.badge{font-size:12px;line-height:16px;font-weight:500;padding:8px 12px;border-radius:14px;gap:6px}
+.badge svg{width:16px;height:16px}
+.badge.info{background:#f8f4ff;color:#6725f4}
+.stage-card .whats-next{padding:12px;margin-top:16px;background:#f9f9f9;border-radius:18px}
+.stage-card .whats-next h3{font-size:12px;line-height:16px;font-weight:600}
+.stage-card .whats-next p{font-size:12px;line-height:19.5px}
+.stage-card>.primary{margin-top:16px;padding:8px 16px;gap:8px;letter-spacing:normal}
+.stage-card>.primary svg{width:16px;height:16px}
+.stage-details>summary{font-size:12px;line-height:16px;font-weight:600;padding:8px 16px;margin-top:8px;border-radius:12px;color:#6725f4;gap:8px}
+.stage-details>summary svg{width:16px;height:16px}
+.stage-detail-body{font-size:14px;line-height:22.75px}
+.academy-heading{width:144px}
+.learning-card>header>span{font-size:14px;line-height:20px;font-weight:500;color:#1c1c1c}
+.learning-stats>div>span,.mock-stat>small,.course-stat strong small{font-size:12px;line-height:16px}
+.mock-stat strong{font-size:32px;line-height:32px;font-weight:600;letter-spacing:-.8px}
+.course-stat strong{font-size:24px;line-height:32px;font-weight:600;letter-spacing:normal}
+.course-track{height:6px}
+.learning-activity-link{min-height:64px;padding:16px;display:grid;grid-template-columns:24px minmax(0,1fr) 20px;gap:12px;border:0;border-radius:22px;background:#f8f4ff;margin-top:16px;font-size:14px;line-height:20px;font-weight:500}
+.learning-activity-link>svg:first-child{width:24px;height:24px;color:#6725f4}.learning-activity-link>svg:last-child{width:20px;height:20px;color:#7e7e7e}
+.rm-card{border-radius:26px;box-shadow:none}.rm-card small{line-height:16px;display:block}.rm-card h3{letter-spacing:normal}
+.learning-sheet-list{border-radius:22px}.learning-sheet-list dt{line-height:22.75px}.learning-sheet-list dd{font-variant-numeric:tabular-nums}
+.sheet[data-kind=learning] h2{padding-right:32px;letter-spacing:normal}.sheet[data-kind=learning] p{margin-top:8px}
