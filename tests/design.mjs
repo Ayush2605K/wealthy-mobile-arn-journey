@@ -39,8 +39,10 @@ for(const [id,sample] of Object.entries(scenarios)){
  assert.equal(document.querySelector('.mock-stat strong').textContent,pct(l.best),id);
  assert.equal(document.querySelector('.mock-stat small').textContent,`${l.mocks??'—'} ${l.mocks===1?'mock':'mocks'} taken`,id);
  assert.equal(document.querySelector('.course-stat strong').firstChild.textContent,pct(l.progress),id);
- const metrics=document.querySelectorAll('.activity-grid dd');
+ click('[data-action=learning]');
+ const metrics=document.querySelectorAll('.learning-sheet-list dd');
  assert.deepEqual([...metrics].map(x=>x.textContent),[pct(l.latest),l.latestDate,String(l.practice??'—'),pct(l.accuracy)],id);
+ close();
  for(const [key,value] of expected.fields){assert.ok($('page').textContent.includes(key),`${id} ${key}`);assert.ok($('page').textContent.includes(String(value)),`${id} ${value}`);}
  if(expected.feedback)assert.ok($('page').textContent.includes(expected.feedback));
  for(const connection of ['ok','invalid_credentials','temporarily_unavailable'])for(const education of ['200','409','403','502','401','404'])for(const team of ['available','partial','empty','502','specialist']){

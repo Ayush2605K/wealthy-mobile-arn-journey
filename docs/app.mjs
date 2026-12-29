@@ -124,6 +124,10 @@ async function action(name){
  else if(name==='journey')setRoute('journey');
  else if(name==='close-sheet')closeSheet();
  else if(name==='milestones')showMilestones();
+ else if(name==='learning'){
+ const l=state.learning;
+ showSheet('learning',`<h2 id="sheet-title">Learning activity</h2><p>NISM Series V-A · Sample records</p><dl class="learning-sheet-list">${[['Latest mock score',pct(l.latest)],['Latest mock date',l.latestDate],['Practice sets',l.practice??'—'],['Practice accuracy',pct(l.accuracy)]].map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`);
+ }
  else if(name==='support')showSupport();
  else if(name==='connection')showConnection();
  else if(name==='academy')academy();
