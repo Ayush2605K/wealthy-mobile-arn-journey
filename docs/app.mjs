@@ -1,6 +1,6 @@
 import {project,milestones} from './model.mjs';
 import {scenarios,teamFixture} from './fixtures.mjs';
-import {esc,pct,icon,button,initials,homeView,journeyView,welcomeSheet} from './ui.mjs?v=design-5';
+import {esc,pct,icon,button,initials,homeView,journeyView,welcomeSheet} from './ui.mjs?v=design-6';
 
 const $=id=>document.getElementById(id);
 const ids=Object.keys(scenarios);
@@ -88,7 +88,8 @@ function showWelcome(){
  showSheet('welcome',welcomeSheet(state,{loading:scenarios[current].loading}),button('View Details','journey'));
 }
 function showMilestones(){
- showSheet('milestones',`<h2 id="sheet-title">All journey steps</h2><p>Your seven registration milestones. Upcoming steps unlock as you progress.</p><div class="timeline-header"><b>Your milestones</b><span>${state.step===6?7:Math.max(0,state.step)} of 7 completed</span></div><ol class="timeline">${milestones.map((name,i)=>`<li class="${i<state.step||state.step===6?'done':i===state.step?'current':''}"><span>${i<state.step||state.step===6?icon('check'):i+1}</span><b>${name}</b>${i>state.step?icon('lock'):i===state.step?icon('right'):''}</li>`).join('')}</ol>`);
+ const complete=state.step===6?7:Math.max(0,state.step);
+ showSheet('milestones',`<h2 id="sheet-title">All journey steps</h2><p>Your seven registration milestones. Upcoming steps unlock as you progress.</p><section aria-labelledby="milestones-title"><div class="timeline-header"><h3 id="milestones-title">Your milestones</h3><span>${complete} of 7 completed</span></div><ol class="timeline" aria-label="ARN journey steps">${milestones.map((name,i)=>{const done=i<complete,current=i===state.step&&!done;return `<li class="${done?'done':current?'current':'upcoming'} ${done&&i<complete-1?'connected':''}"><button ${current?'data-action="close-sheet" aria-current="step"':'disabled'} aria-pressed="${current}"><span class="milestone-number">${i+1}</span><span class="milestone-label">${name}</span>${done?`<span class="milestone-check" aria-label="Completed">${icon('check')}</span>`:current?icon('right'):icon('lock')}</button></li>`}).join('')}</ol></section>`);
 }
 function showSupport(){
  const members=team().members;

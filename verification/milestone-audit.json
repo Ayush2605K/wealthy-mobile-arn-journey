@@ -1,0 +1,250 @@
+[
+  {
+    "count": "0 of 7 completed",
+    "current": 1,
+    "done": 0,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "programme-started"
+  },
+  {
+    "count": "1 of 7 completed",
+    "current": 1,
+    "done": 1,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "profile-pending"
+  },
+  {
+    "count": "1 of 7 completed",
+    "current": 1,
+    "done": 1,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "profile-disapproved"
+  },
+  {
+    "count": "1 of 7 completed",
+    "current": 1,
+    "done": 1,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "profile-disapproved-no-feedback"
+  },
+  {
+    "count": "1 of 7 completed",
+    "current": 1,
+    "done": 1,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "profile-unknown"
+  },
+  {
+    "count": "2 of 7 completed",
+    "current": 1,
+    "done": 2,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "profile-approved"
+  },
+  {
+    "count": "1 of 7 completed",
+    "current": 1,
+    "done": 1,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "profile-approved-stage-lag"
+  },
+  {
+    "count": "3 of 7 completed",
+    "current": 1,
+    "done": 3,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "exam-booked"
+  },
+  {
+    "count": "3 of 7 completed",
+    "current": 1,
+    "done": 3,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "exam-rescheduled"
+  },
+  {
+    "count": "3 of 7 completed",
+    "current": 1,
+    "done": 3,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "exam-rebooked"
+  },
+  {
+    "count": "3 of 7 completed",
+    "current": 1,
+    "done": 3,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "exam-booked-no-details"
+  },
+  {
+    "count": "3 of 7 completed",
+    "current": 1,
+    "done": 3,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "exam-date-passed"
+  },
+  {
+    "count": "3 of 7 completed",
+    "current": 1,
+    "done": 3,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "result-unknown-recent"
+  },
+  {
+    "count": "3 of 7 completed",
+    "current": 1,
+    "done": 3,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "result-unknown-old"
+  },
+  {
+    "count": "3 of 7 completed",
+    "current": 1,
+    "done": 3,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "exam-not-cleared"
+  },
+  {
+    "count": "3 of 7 completed",
+    "current": 1,
+    "done": 3,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "exam-missed"
+  },
+  {
+    "count": "2 of 7 completed",
+    "current": 1,
+    "done": 2,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "booking-refunded"
+  },
+  {
+    "count": "3 of 7 completed",
+    "current": 1,
+    "done": 3,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "refund-then-booked"
+  },
+  {
+    "count": "4 of 7 completed",
+    "current": 1,
+    "done": 4,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "exam-cleared"
+  },
+  {
+    "count": "5 of 7 completed",
+    "current": 1,
+    "done": 5,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "arn-applied"
+  },
+  {
+    "count": "7 of 7 completed",
+    "current": 0,
+    "done": 7,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "arn-attached"
+  },
+  {
+    "count": "2 of 7 completed",
+    "current": 1,
+    "done": 2,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "credentials"
+  },
+  {
+    "count": "3 of 7 completed",
+    "current": 1,
+    "done": 3,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "temporary-nism-error"
+  },
+  {
+    "count": "2 of 7 completed",
+    "current": 1,
+    "done": 2,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "zero-mock"
+  },
+  {
+    "count": "2 of 7 completed",
+    "current": 1,
+    "done": 2,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "no-learning-activity"
+  },
+  {
+    "count": "2 of 7 completed",
+    "current": 1,
+    "done": 2,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "course-complete"
+  },
+  {
+    "count": "2 of 7 completed",
+    "current": 1,
+    "done": 2,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "practice-accuracy-missing"
+  },
+  {
+    "count": "2 of 7 completed",
+    "current": 1,
+    "done": 2,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "learning-setup"
+  },
+  {
+    "count": "2 of 7 completed",
+    "current": 1,
+    "done": 2,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "learning-denied"
+  },
+  {
+    "count": "2 of 7 completed",
+    "current": 1,
+    "done": 2,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "learning-error"
+  },
+  {
+    "count": "2 of 7 completed",
+    "current": 1,
+    "done": 2,
+    "numbered": "1,2,3,4,5,6,7",
+    "rows": 7,
+    "state": "no-team"
+  }
+]
